@@ -1,0 +1,9 @@
+CLAUDE.md
+actividad
+props.txt
+.venv
+requirements.txt
+.idea/
+output/
+__pycache__/
+*.pyc
